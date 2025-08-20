@@ -5,6 +5,11 @@ $description = "This is a simple PHP script to demonstrate basic syntax and stru
 $keywords = "PHP, programming, tutorial, beginner";
 $author = "Moniruzzaman";
 
+$value = null;
+
+unset($value);;
+$value = "This is a value that can be set or unset dynamically.";
+
 ?>
 
 
@@ -27,6 +32,8 @@ $author = "Moniruzzaman";
     <h1><?= $title ?></h1>
     <p><?= $message ?></p>
     <p><?= $description ?></p>
+
+    <p><?= $value ?></p>
 </body>
 
 </html>
